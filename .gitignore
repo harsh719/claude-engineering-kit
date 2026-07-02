@@ -1,0 +1,30 @@
+# Secrets — never commit these
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.*
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Build / deps (kept generic; adapt per project)
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs / temp
+*.log
+tmp/
+.cache/

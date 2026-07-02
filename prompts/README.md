@@ -4,6 +4,7 @@ Ready-to-run agent prompts, one per engineering operation. Each references the k
 
 | Prompt | When to use |
 |--------|-------------|
+| [`retrofit.prompt.md`](retrofit.prompt.md) | Assess an existing codebase and produce a safe, prioritized remediation roadmap (no rewrite). |
 | [`feature.prompt.md`](feature.prompt.md) | Drive a whole feature end-to-end (orchestrates the others). |
 | [`architecture.prompt.md`](architecture.prompt.md) | Decide where logic lives before building. |
 | [`audit.prompt.md`](audit.prompt.md) | Understand a concept / diagnose before changing. |

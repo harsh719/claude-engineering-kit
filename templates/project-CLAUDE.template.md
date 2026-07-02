@@ -17,6 +17,14 @@
 - **Stage:** <prototype | private beta | production with real users>
 - **Who builds on it:** <you, team, contractors — all follow the kit>
 
+## 1a. Adoption status (delete if greenfield)
+- **Type:** <greenfield (new) | brownfield (existing, being retrofitted)>
+- **If brownfield — retrofit phase:** <Assess | Stabilize | Establish ownership | Harden | Sustain> (see `ADOPTION.md`)
+- **Safety net status:** secrets rotated <y/n> · backup+restore tested <y/n> · rollback proven <y/n> · observability <y/n> · characterization tests started <y/n>
+- **Concepts already given a single canonical owner:** <list>
+- **Concepts still with multiple owners (in progress / queued):** <list>
+- **Debt register location:** <link — the ranked remaining items from the Phase 1 assessment>
+
 ## 2. Product context
 - **The job the product does:** <the core user outcome>
 - **ICP / primary users:** <who>
